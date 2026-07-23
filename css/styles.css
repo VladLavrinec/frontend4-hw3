@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+img {
+    width: 100%;
+    max-width: 800px;
+    height: 200px;
+    margin: auto;
+
+    background-color: #f0f0f0;
+
+    object-fit: cover;
+}
